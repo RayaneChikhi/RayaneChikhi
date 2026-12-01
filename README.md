@@ -68,14 +68,6 @@ Laboratory for Information and Decision Systems (LIDS), under the supervision of
 
 I also spent a year teaching mathematics to high school students in France through the Cordées de la réussite programme.
 
-## 🌐 Languages
-
-| Language | Proficiency |
-|---|---|
-| Arabic | Native |
-| French | Fluent |
-| English | Fluent |
-
 ## 📫 Contact
 
 I'm happy to discuss optimization, deep learning theory, training algorithms and open-source projects.
